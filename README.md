@@ -20,10 +20,6 @@
 ---
 
 <p align="center">
-  <a href="https://substack.com/@idl3o">
-    <img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack">
-  </a>
-  &nbsp;
   <a href="https://idl3o.github.io/cv/">
     <img src="https://img.shields.io/badge/Curriculum_Vitae-0D1117?style=for-the-badge&labelColor=D4AF37&label=CV" alt="Curriculum Vitae">
   </a>
