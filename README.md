@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://idl3o.github.io/derivation-of-value">D-of-V</a> ·
+  <sub><a href="(https://idl3o.github.io/second-anthology/)">an anthology of money</a> ·
   <a <a href="https://esoterica.vercel.app">esoterica</a>
 </p>
 
