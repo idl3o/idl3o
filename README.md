@@ -14,7 +14,6 @@
 
 <p align="center">
   <sub><a href="https://idl3o.github.io/second-anthology/">an anthology of money</a> ·
-  <a <a href="https://esoterica.vercel.app">esoterica</a>
   <a href="https://idl3o.github.io/derivation-of-value">derivation of value</a>
 </p>
 
